@@ -1,0 +1,39 @@
+ticket_id,text,category
+1,Unable to access my bank statement,Billing
+2,Payment deducted twice,Billing
+3,Refund not received,Billing
+4,Invoice amount is incorrect,Billing
+5,Extra charges on my bill,Billing
+6,Payment failed but amount deducted,Billing
+7,Need clarification on monthly charges,Billing
+8,Incorrect billing information,Billing
+9,Subscription payment issue,Billing
+10,Request for payment receipt,Billing
+11,Cannot login to my account,Technical
+12,Application keeps crashing,Technical
+13,Website is not loading,Technical
+14,Password reset link not working,Technical
+15,Unable to upload documents,Technical
+16,Mobile app showing error,Technical
+17,Server connection problem,Technical
+18,Login page not responding,Technical
+19,Software installation issue,Technical
+20,Network connectivity problem,Technical
+21,Account is locked,Account
+22,Need to update my email address,Account
+23,Unable to change phone number,Account
+24,Request to close my account,Account
+25,Profile information is incorrect,Account
+26,Account verification pending,Account
+27,Need to update personal details,Account
+28,Account activation issue,Account
+29,How to change my username,Account
+30,My account access is restricted,Account
+36,Account password reset request,Technical
+37,Refund not received,Billing
+38,Invoice amount is incorrect,Billing
+39,CANNOT LOGIN TO MY ACCOUNT,Technical
+40,application keeps crashing,Technical
+41,Need to update my email address,Account
+42,Extra charges on my bill,Billing
+46,Customer profile update request,Account
